@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "news",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "features": [
   {
    "type": "Feature",
@@ -940,9 +940,10 @@
     "outlet": "George Herald",
     "url": "https://www.georgeherald.com/Schools/Article/Academic/public-information-meeting-re-new-high-school-that-s-to-open-in-2029-202611110333",
     "also_urls": [
-     "https://www.georgeherald.com/News/Article/Local-News/residents-threaten-legal-action-over-new-high-school-202611180251"
+     "https://www.georgeherald.com/News/Article/Local-News/residents-threaten-legal-action-over-new-high-school-202611180251",
+     "https://www.georgeherald.com/Schools/Article/Academic/wced-responds-to-concerns-over-new-george-east-high-school-202611250151"
     ],
-    "summary": "WCED confirms the new high school on Erf 6979, Stander Street, George (up to 1,120 learners; 30 standard + 4 specialist classrooms; rugby and netball fields; space for future expansion) is aiming to open January 2029. Awaiting a construction work permit from the Department of Labour. Contractor H and I Construction notified an information meeting at Pine Lodge on Mon 16 Nov 2026, 18:30–20:30; residents are concerned about traffic and the main gate in Stander Street opposite Genevafontein Retirement Village. Watch: public (WCED) school project with a contractor appointed, not a private prospect. Update (George Herald, 19 Nov 2026): contractor has moved on site (construction from 17 Nov; project cost given as R135m); a group of residents (incl. Adv Gert van Niekerk; Ward 18 committee) is circulating a petition and consulting lawyers about a possible interdict, citing location, traffic impact, no access to the traffic impact study and lack of consultation. WCED and George Municipality comment awaited.",
+    "summary": "WCED confirms the new high school on Erf 6979, Stander Street, George (up to 1,120 learners; 30 standard + 4 specialist classrooms; rugby and netball fields; space for future expansion) is aiming to open January 2029. Awaiting a construction work permit from the Department of Labour. Contractor H and I Construction notified an information meeting at Pine Lodge on Mon 16 Nov 2026, 18:30–20:30; residents are concerned about traffic and the main gate in Stander Street opposite Genevafontein Retirement Village. Watch: public (WCED) school project with a contractor appointed, not a private prospect. Update (George Herald, 19 Nov 2026): contractor has moved on site (construction from 17 Nov; project cost given as R135m); a group of residents (incl. Adv Gert van Niekerk; Ward 18 committee) is circulating a petition and consulting lawyers about a possible interdict, citing location, traffic impact, no access to the traffic impact study and lack of consultation. WCED and George Municipality comment awaited. Update (George Herald, 26 Nov 2026): WCED says a traffic impact assessment (7 May 2025) was approved by George Municipality; 2 m sidewalks and raised intersections with pedestrian crossings planned on Stander Street; residents also raise nesting lapwings and infilling of a marshy area; a project liaison committee is to be set up, construction continues; the Herald awaits confirmation whether an EIA was done.",
     "place": "Stander Street, George (Erf 6979)",
     "erf": "6979",
     "developer": "Western Cape Education Department; contractor H and I Construction",
@@ -1002,6 +1003,27 @@
     "first_seen": "2026-11-23",
     "located": true,
     "location_source": "Nominatim: Willow Street, Pacaltsdorp/Seaview, George (approximate street point; settlement not geocoded)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "61e3852591c6",
+    "headline": "George suspends building plan submissions 20 Nov to 11 Jan; local industry warns of knock-on for projects",
+    "date": "2026-11-26",
+    "outlet": "George Herald",
+    "url": "https://www.georgeherald.com/News/Article/Local-News/early-closure-of-building-plan-submissions-impacts-whole-industry-202611250331",
+    "also_urls": [],
+    "summary": "George Municipality stopped accepting building plan applications after 20 Nov (service reopens 11 Jan 2027); A22 inspection requests after 11 Dec handled later; online-portal upload help ends mid-December (pre-submission consultations possible). Developer Justin Williamson and RW Architects (Sylvia Watson) say the early closure hurts approvals and January starts. Watch: municipal process/timing item, no specific project.",
+    "place": "George (municipality-wide)",
+    "erf": "",
+    "developer": "George Municipality (Planning and Development)",
+    "classification": "Future development to watch",
+    "map_link": "",
+    "first_seen": "2026-11-30",
+    "located": false,
+    "location_source": ""
    }
   }
  ]
