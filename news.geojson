@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "news",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "features": [
   {
    "type": "Feature",
@@ -941,9 +941,10 @@
     "url": "https://www.georgeherald.com/Schools/Article/Academic/public-information-meeting-re-new-high-school-that-s-to-open-in-2029-202611110333",
     "also_urls": [
      "https://www.georgeherald.com/News/Article/Local-News/residents-threaten-legal-action-over-new-high-school-202611180251",
-     "https://www.georgeherald.com/Schools/Article/Academic/wced-responds-to-concerns-over-new-george-east-high-school-202611250151"
+     "https://www.georgeherald.com/Schools/Article/Academic/wced-responds-to-concerns-over-new-george-east-high-school-202611250151",
+     "https://www.georgeherald.com/News/Article/Local-News/several-schools-receive-extra-classrooms-to-respond-to-space-shortage-202612020948"
     ],
-    "summary": "WCED confirms the new high school on Erf 6979, Stander Street, George (up to 1,120 learners; 30 standard + 4 specialist classrooms; rugby and netball fields; space for future expansion) is aiming to open January 2029. Awaiting a construction work permit from the Department of Labour. Contractor H and I Construction notified an information meeting at Pine Lodge on Mon 16 Nov 2026, 18:30–20:30; residents are concerned about traffic and the main gate in Stander Street opposite Genevafontein Retirement Village. Watch: public (WCED) school project with a contractor appointed, not a private prospect. Update (George Herald, 19 Nov 2026): contractor has moved on site (construction from 17 Nov; project cost given as R135m); a group of residents (incl. Adv Gert van Niekerk; Ward 18 committee) is circulating a petition and consulting lawyers about a possible interdict, citing location, traffic impact, no access to the traffic impact study and lack of consultation. WCED and George Municipality comment awaited. Update (George Herald, 26 Nov 2026): WCED says a traffic impact assessment (7 May 2025) was approved by George Municipality; 2 m sidewalks and raised intersections with pedestrian crossings planned on Stander Street; residents also raise nesting lapwings and infilling of a marshy area; a project liaison committee is to be set up, construction continues; the Herald awaits confirmation whether an EIA was done.",
+    "summary": "WCED confirms the new high school on Erf 6979, Stander Street, George (up to 1,120 learners; 30 standard + 4 specialist classrooms; rugby and netball fields; space for future expansion) is aiming to open January 2029. Awaiting a construction work permit from the Department of Labour. Contractor H and I Construction notified an information meeting at Pine Lodge on Mon 16 Nov 2026, 18:30–20:30; residents are concerned about traffic and the main gate in Stander Street opposite Genevafontein Retirement Village. Watch: public (WCED) school project with a contractor appointed, not a private prospect. Update (George Herald, 19 Nov 2026): contractor has moved on site (construction from 17 Nov; project cost given as R135m); a group of residents (incl. Adv Gert van Niekerk; Ward 18 committee) is circulating a petition and consulting lawyers about a possible interdict, citing location, traffic impact, no access to the traffic impact study and lack of consultation. WCED and George Municipality comment awaited. Update (George Herald, 26 Nov 2026): WCED says a traffic impact assessment (7 May 2025) was approved by George Municipality; 2 m sidewalks and raised intersections with pedestrian crossings planned on Stander Street; residents also raise nesting lapwings and infilling of a marshy area; a project liaison committee is to be set up, construction continues; the Herald awaits confirmation whether an EIA was done. Update (George Herald, 4 Dec 2026): WCED (Bronagh Hammond) rejects double-shift schooling as an alternative to building schools where land is zoned for education, referring to the \"new Loerie Park high school currently being developed\" and the traffic/community concerns about it (taken to be this project); classrooms were added at St Paul’s Primary, Dellville Park Primary, Tyholora Primary, York High and Carpe Diem since 2022/23; the Eden and Central Karoo district office is doing an infrastructure and schooling needs assessment for greater George.",
     "place": "Stander Street, George (Erf 6979)",
     "erf": "6979",
     "developer": "Western Cape Education Department; contractor H and I Construction",
@@ -1024,6 +1025,33 @@
     "first_seen": "2026-11-30",
     "located": false,
     "location_source": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.5135604,
+     -33.9979676
+    ]
+   },
+   "properties": {
+    "id": "a8f68e74dcdd",
+    "headline": "\"Garden Route City\": Compregen applies for phased residential development on former Destiny Africa land across the N2 from Garden Route Mall",
+    "date": "2026-12-03",
+    "outlet": "George Herald",
+    "url": "https://www.georgeherald.com/News/Article/Business/new-residential-plans-for-former-destiny-africa-land-202612020944",
+    "also_urls": [],
+    "summary": "Application before George Municipality for the 433 ha former Destiny Africa / Sallywood property (owner Compregen (Pty) Ltd, bought 2023; town planning report by DMC Town Planning). Phase 1 ~66 ha with ~626 residential opportunities (~255 group housing units, 271 residential erven), neighbourhood shops, medical and recreational facilities and a crèche; ~106 ha rezoned to formalise the private nature reserve, a further 21 ha nature conservation. Access via a proposed Garden Route Boulevard linking to Park Road through Protea Park over an upgraded N2 bridge. Water source availability still to be confirmed by the municipality; developer to fund project-specific infrastructure; phased implementation through 2035 (project manager Barend Greyling). Acting planning director Delia Power declined to comment on merits. Watch: large scheme with a professional team already appointed; the 271 erven may later mean plot-to-plan work.",
+    "place": "Kraaibosch South, opposite Garden Route Mall, George",
+    "erf": "Farm Kraai Bosch 195 Ptns 7, 23 & 48",
+    "developer": "Compregen (Pty) Ltd (DMC Town Planning)",
+    "classification": "Future development to watch",
+    "map_link": "Farm195-Ptn7-23-48-Kraaibosch (same application already on the map; mun ref 5151459)",
+    "first_seen": "2026-12-07",
+    "located": true,
+    "location_source": "Centroid of the Farm195-Ptn7-23-48-Kraaibosch polygon in applications.geojson (George CITP parcels)"
    }
   }
  ]
